@@ -1,7 +1,9 @@
 # DIKWP COVARIA OS
 
-**协变语义角色、跨世界转运与理论证伪运行时**  
-**Covariant Semantic Roles, Cross-World Transport and Theory Falsification Runtime**
+Created by Yucong Duan (段玉聪).
+
+协变语义角色、跨世界转运与理论证伪运行时  
+Covariant Semantic Roles, Cross-World Transport and Theory Falsification Runtime
 
 COVARIA develops DIKWP from a five-box classification into a falsifiable, frame-indexed semantic dynamics. It treats D/I/K/W/P as overlapping roles that an episode performs under an observer, context, purpose, time, modality, evidence policy and power position. It then asks whether role changes can be transported across worlds, whether the 25 ordered transformations are operationally distinguishable, whether Purpose survives ablation, and whether local role assignments admit a global section.
 
@@ -46,7 +48,7 @@ Open `http://127.0.0.1:8765`.
 
 ## Evidence boundary
 
-The frozen reference run is an **E2 author-computational synthetic mechanism test**. It does not establish universal DIKWP ontology, real-world superiority, independent replication, artificial consciousness, or production authorization.
+The frozen reference run is an E2 author-computational synthetic mechanism test. It does not establish universal DIKWP ontology, real-world superiority, independent replication, artificial consciousness, or production authorization.
 
 ## Repository layout
 
